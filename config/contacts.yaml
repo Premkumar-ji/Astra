@@ -1,0 +1,28 @@
+# Name -> email/phone mapping (starter)
+# Keep sensitive details out of version control.
+
+contacts:
+  Example User:
+    email: "example@example.com"
+    phone: "+10000000000"
+  Aarav Sharma:
+    phone: "+919100000001"
+  Vivaan Patel:
+    phone: "+919100000002"
+  Aditya Verma:
+    phone: "+919100000003"
+  Papa:
+    phone: "+9708689465"
+  Sai Kumar:
+    phone: "+919100000005"
+  Ananya Gupta:
+    phone: "+919100000006"
+  Diya Iyer:
+    phone: "+919100000007"
+  Kavya Nair:
+    phone: "+919100000008"
+  Meera Reddy:
+    phone: "+919100000009"
+  Priya Mehta:
+    phone: "+919100000010"
+

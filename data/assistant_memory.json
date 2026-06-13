@@ -1,0 +1,1920 @@
+{
+  "schema_version": 3,
+  "next_sequence_id": 138,
+  "media_state": {
+    "is_playing": true,
+    "is_paused": false,
+    "last_source": "youtube",
+    "last_detected_at": null,
+    "confidence": "low"
+  },
+  "current_work_task": {
+    "id": 137,
+    "timestamp": "2026-06-13T17:15:43.993977+00:00",
+    "command": "close File Explorer",
+    "intent": "structured.command",
+    "status": "ok",
+    "message": "Closed 1 file explorer window(s)."
+  },
+  "pending_whatsapp_message": null,
+  "task_list": [
+    {
+      "id": 38,
+      "timestamp": "2026-05-09T08:55:37.256627+00:00",
+      "command": "play music",
+      "intent": "media.play",
+      "status": "ok",
+      "message": "Resumed music."
+    },
+    {
+      "id": 39,
+      "timestamp": "2026-05-09T08:56:01.614607+00:00",
+      "command": "play Radhe Radhe",
+      "intent": "media.play_song",
+      "status": "ok",
+      "message": "Playing radhe radhe on YouTube."
+    },
+    {
+      "id": 40,
+      "timestamp": "2026-05-09T08:56:10.003994+00:00",
+      "command": "stop the music",
+      "intent": "media.stop",
+      "status": "ok",
+      "message": "Stopped music."
+    },
+    {
+      "id": 41,
+      "timestamp": "2026-05-09T08:56:15.235236+00:00",
+      "command": "Resume the music",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 42,
+      "timestamp": "2026-05-09T08:56:21.487316+00:00",
+      "command": "plate",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 43,
+      "timestamp": "2026-05-09T08:56:32.063075+00:00",
+      "command": "play it",
+      "intent": "media.play_song",
+      "status": "ok",
+      "message": "Playing it on YouTube."
+    },
+    {
+      "id": 44,
+      "timestamp": "2026-05-09T08:59:55.823996+00:00",
+      "command": "open YouTube and play Radhe Radhe",
+      "intent": "structured.compound",
+      "status": "ok",
+      "message": "Opening youtube. I did not understand that command."
+    },
+    {
+      "id": 45,
+      "timestamp": "2026-05-09T09:00:26.249039+00:00",
+      "command": "play Radhe Radhe",
+      "intent": "media.play_song",
+      "status": "ok",
+      "message": "Playing radhe radhe on YouTube."
+    },
+    {
+      "id": 46,
+      "timestamp": "2026-05-09T09:00:32.932875+00:00",
+      "command": "stop the music",
+      "intent": "media.stop",
+      "status": "ok",
+      "message": "Stopped music."
+    },
+    {
+      "id": 47,
+      "timestamp": "2026-05-09T09:00:47.588791+00:00",
+      "command": "stop it",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 48,
+      "timestamp": "2026-05-09T09:00:52.227526+00:00",
+      "command": "pause it",
+      "intent": "media.pause",
+      "status": "ok",
+      "message": "Paused music."
+    },
+    {
+      "id": 49,
+      "timestamp": "2026-05-09T09:01:06.349632+00:00",
+      "command": "play it",
+      "intent": "media.play_song",
+      "status": "ok",
+      "message": "Playing it on YouTube."
+    },
+    {
+      "id": 50,
+      "timestamp": "2026-05-09T09:04:14.993237+00:00",
+      "command": "play Radhe Radhe",
+      "intent": "media.play_song",
+      "status": "ok",
+      "message": "Playing radhe radhe on YouTube."
+    },
+    {
+      "id": 51,
+      "timestamp": "2026-05-09T09:04:21.632162+00:00",
+      "command": "pause it",
+      "intent": "media.pause",
+      "status": "ok",
+      "message": "Paused music."
+    },
+    {
+      "id": 52,
+      "timestamp": "2026-05-09T09:04:29.333609+00:00",
+      "command": "play that",
+      "intent": "media.play",
+      "status": "failed",
+      "message": "I could not do that: name '[redacted]' is not defined"
+    },
+    {
+      "id": 53,
+      "timestamp": "2026-05-09T09:04:51.727629+00:00",
+      "command": "play",
+      "intent": "media.play",
+      "status": "failed",
+      "message": "I could not do that: name '[redacted]' is not defined"
+    },
+    {
+      "id": 54,
+      "timestamp": "2026-05-09T09:05:12.618319+00:00",
+      "command": "what is business start music is not defined",
+      "intent": "structured.command",
+      "status": "ok",
+      "message": "Opening music is not defined."
+    },
+    {
+      "id": 55,
+      "timestamp": "2026-05-09T09:05:23.480016+00:00",
+      "command": "play the song",
+      "intent": "media.play",
+      "status": "failed",
+      "message": "I could not do that: name '[redacted]' is not defined"
+    },
+    {
+      "id": 56,
+      "timestamp": "2026-05-09T09:06:56.141757+00:00",
+      "command": "call to a non existing function",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 57,
+      "timestamp": "2026-05-09T09:07:04.295947+00:00",
+      "command": "and proper memory status updates like how the past tense negative works",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 58,
+      "timestamp": "2026-05-09T09:07:33.121515+00:00",
+      "command": "play Mahabharat",
+      "intent": "media.play_song",
+      "status": "ok",
+      "message": "Playing mahabharat on YouTube."
+    },
+    {
+      "id": 59,
+      "timestamp": "2026-05-09T09:07:50.009558+00:00",
+      "command": "pause it",
+      "intent": "media.pause",
+      "status": "ok",
+      "message": "Paused music."
+    },
+    {
+      "id": 60,
+      "timestamp": "2026-05-09T09:08:04.115354+00:00",
+      "command": "play that",
+      "intent": "media.play",
+      "status": "ok",
+      "message": "Resumed music."
+    },
+    {
+      "id": 61,
+      "timestamp": "2026-05-09T09:08:12.603617+00:00",
+      "command": "respect",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 62,
+      "timestamp": "2026-05-09T09:09:14.156319+00:00",
+      "command": "open media player",
+      "intent": "structured.command",
+      "status": "ok",
+      "message": "Opening media player."
+    },
+    {
+      "id": 63,
+      "timestamp": "2026-05-09T09:09:35.507674+00:00",
+      "command": "play it",
+      "intent": "media.play",
+      "status": "ok",
+      "message": "Resumed music."
+    },
+    {
+      "id": 64,
+      "timestamp": "2026-05-09T09:09:42.655247+00:00",
+      "command": "play next",
+      "intent": "media.play_song",
+      "status": "ok",
+      "message": "Playing next on YouTube."
+    },
+    {
+      "id": 65,
+      "timestamp": "2026-06-13T15:36:37.813595+00:00",
+      "command": "open YouTube and play Radhe Radhe and also open Chrome open amazon.com",
+      "intent": "structured.compound",
+      "status": "ok",
+      "message": "Opening youtube. I did not understand that command. Opening chrome open amazon.com."
+    },
+    {
+      "id": 66,
+      "timestamp": "2026-06-13T15:37:09.251463+00:00",
+      "command": "I asked you to open Chrome and amazon.com",
+      "intent": "structured.compound",
+      "status": "ok",
+      "message": "Opening chrome. I did not understand that command."
+    },
+    {
+      "id": 67,
+      "timestamp": "2026-06-13T15:37:24.047572+00:00",
+      "command": "open amazon.com",
+      "intent": "structured.command",
+      "status": "ok",
+      "message": "Opening amazon.com."
+    },
+    {
+      "id": 68,
+      "timestamp": "2026-06-13T15:37:43.351200+00:00",
+      "command": "play Radhe Radhe",
+      "intent": "media.play_song",
+      "status": "ok",
+      "message": "Playing radhe radhe on YouTube."
+    },
+    {
+      "id": 69,
+      "timestamp": "2026-06-13T15:43:46.592948+00:00",
+      "command": "WhatsApp",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 70,
+      "timestamp": "2026-06-13T15:44:07.223409+00:00",
+      "command": "understand the user Responsibility in the context of structure and natural language in",
+      "intent": "structured.compound",
+      "status": "ok",
+      "message": "I did not understand that command. I did not understand that command."
+    },
+    {
+      "id": 71,
+      "timestamp": "2026-06-13T15:44:16.214813+00:00",
+      "command": "Ram Singh Happy Birthday to Sara",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 72,
+      "timestamp": "2026-06-13T15:44:29.501603+00:00",
+      "command": "after 15 minutes in WhatsApp automatically located in search for correct contact when the chat with the contact this time",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 73,
+      "timestamp": "2026-06-13T15:44:47.429196+00:00",
+      "command": "the system must be asking for the missing information instead of restarting the entire field including",
+      "intent": "structured.command",
+      "status": "ok",
+      "message": "System control executed: restart."
+    },
+    {
+      "id": 74,
+      "timestamp": "2026-06-13T16:02:14.661105+00:00",
+      "command": "open WhatsApp and send message to John hai",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I couldn't find a WhatsApp contact named 'John hai'. Please verify the name or choose another contact."
+    },
+    {
+      "id": 75,
+      "timestamp": "2026-06-13T16:02:30.792965+00:00",
+      "command": "I could find my WhatsApp contact number",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I couldn't find a WhatsApp contact named 'I could find my WhatsApp contact number'. Please verify the name or choose another contact."
+    },
+    {
+      "id": 76,
+      "timestamp": "2026-06-13T16:02:48.826726+00:00",
+      "command": "WhatsApp message",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I couldn't find a WhatsApp contact named 'WhatsApp message'. Please verify the name or choose another contact."
+    },
+    {
+      "id": 77,
+      "timestamp": "2026-06-13T16:02:56.793764+00:00",
+      "command": "send a WhatsApp message",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I couldn't find a WhatsApp contact named 'send a WhatsApp message'. Please verify the name or choose another contact."
+    },
+    {
+      "id": 78,
+      "timestamp": "2026-06-13T16:03:15.881749+00:00",
+      "command": "tell Rahul I'll be late",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I couldn't find a WhatsApp contact named 'tell Rahul I'll be late'. Please verify the name or choose another contact."
+    },
+    {
+      "id": 79,
+      "timestamp": "2026-06-13T16:05:05.053358+00:00",
+      "command": "send Arjun that I'll be late",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I couldn't find a WhatsApp contact named 'send Arjun that I'll be late'. Please verify the name or choose another contact."
+    },
+    {
+      "id": 80,
+      "timestamp": "2026-06-13T16:05:30.927789+00:00",
+      "command": "send Arjun Singh I'll be early today",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I couldn't find a WhatsApp contact named 'send Arjun Singh I'll be early today'. Please verify the name or choose another contact."
+    },
+    {
+      "id": 81,
+      "timestamp": "2026-06-13T16:06:10.542691+00:00",
+      "command": "yeah I confirm it",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I couldn't find a WhatsApp contact named 'yeah I confirm it'. Please verify the name or choose another contact."
+    },
+    {
+      "id": 82,
+      "timestamp": "2026-06-13T16:06:34.613009+00:00",
+      "command": "Bajrangi transmission",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I couldn't find a WhatsApp contact named 'Bajrangi transmission'. Please verify the name or choose another contact."
+    },
+    {
+      "id": 83,
+      "timestamp": "2026-06-13T16:07:02.918129+00:00",
+      "command": "there are two features for the short form and the more natural farming method for past life",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I couldn't find a WhatsApp contact named 'there are two features for the short form and the more natural farming method for past life'. Please verify the name or choose another contact."
+    },
+    {
+      "id": 84,
+      "timestamp": "2026-06-13T16:07:13.437490+00:00",
+      "command": "contact",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I couldn't find a WhatsApp contact named 'contact'. Please verify the name or choose another contact."
+    },
+    {
+      "id": 85,
+      "timestamp": "2026-06-13T16:07:19.161550+00:00",
+      "command": "without exposing the input in",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I couldn't find a WhatsApp contact named 'without exposing the input in'. Please verify the name or choose another contact."
+    },
+    {
+      "id": 86,
+      "timestamp": "2026-06-13T16:07:24.310184+00:00",
+      "command": "wallpaper talking",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I couldn't find a WhatsApp contact named 'wallpaper talking'. Please verify the name or choose another contact."
+    },
+    {
+      "id": 87,
+      "timestamp": "2026-06-13T16:07:36.768032+00:00",
+      "command": "now I am testing the exact Voice Translator",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I couldn't find a WhatsApp contact named 'now I am testing the exact Voice Translator'. Please verify the name or choose another contact."
+    },
+    {
+      "id": 88,
+      "timestamp": "2026-06-13T16:08:37.841878+00:00",
+      "command": "we will be playing football",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I couldn't find a WhatsApp contact named 'we will be playing football'. Please verify the name or choose another contact."
+    },
+    {
+      "id": 89,
+      "timestamp": "2026-06-13T16:08:54.564931+00:00",
+      "command": "send Arjun we will be playing football",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I still need a valid WhatsApp contact before I can send it."
+    },
+    {
+      "id": 90,
+      "timestamp": "2026-06-13T16:09:14.718858+00:00",
+      "command": "show me the valid WhatsApp contact number",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I couldn't find a WhatsApp contact named 'show me the valid WhatsApp contact number'. Please verify the name or choose another contact."
+    },
+    {
+      "id": 91,
+      "timestamp": "2026-06-13T16:09:31.406305+00:00",
+      "command": "send Arjun Singh that we will be playing football today",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "Recipient: Arjun Singh\nMessage: that we will be playing football today\nPlease confirm if you would like me to send this message."
+    },
+    {
+      "id": 92,
+      "timestamp": "2026-06-13T16:09:46.419860+00:00",
+      "command": "yes I confirm it",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "Message sent successfully to Arjun Singh."
+    },
+    {
+      "id": 93,
+      "timestamp": "2026-06-13T16:11:11.812674+00:00",
+      "command": "ok tell papa that I'll be coming to my today",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 94,
+      "timestamp": "2026-06-13T16:13:16.285207+00:00",
+      "command": "ok tell papa that I'll be arriving today at 6:00",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "Recipient: Papa\nMessage: I'll be arriving today at 6:00\nPlease confirm if you would like me to send this message."
+    },
+    {
+      "id": 95,
+      "timestamp": "2026-06-13T16:13:27.910233+00:00",
+      "command": "yeah confirm it",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "Message sent successfully to Papa."
+    },
+    {
+      "id": 96,
+      "timestamp": "2026-06-13T16:19:01.342375+00:00",
+      "command": "speed test",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 97,
+      "timestamp": "2026-06-13T16:21:28.483267+00:00",
+      "command": "open WhatsApp and send the message to papa I'll be arriving today",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I couldn't find a WhatsApp contact named 'papa I'll be arriving today'. Please verify the name or choose another contact."
+    },
+    {
+      "id": 98,
+      "timestamp": "2026-06-13T16:21:41.455400+00:00",
+      "command": "send message to papa I'll be arriving today",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I still need a valid WhatsApp contact before I can send it."
+    },
+    {
+      "id": 99,
+      "timestamp": "2026-06-13T16:21:51.055374+00:00",
+      "command": "send papa I'll be arriving today",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "Recipient: Papa\nMessage: I'll be arriving today\nPlease confirm if you would like me to send this message."
+    },
+    {
+      "id": 100,
+      "timestamp": "2026-06-13T16:22:09.082246+00:00",
+      "command": "yes I confirm it",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "Message sent successfully to Papa."
+    },
+    {
+      "id": 101,
+      "timestamp": "2026-06-13T16:24:50.407705+00:00",
+      "command": "mobile WhatsApp",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 102,
+      "timestamp": "2026-06-13T16:29:17.726342+00:00",
+      "command": "send message to papa I'll be arriving today at 6:00 and I have to pick me up at 6:30",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "Recipient: Papa\nMessage: I'll be arriving today at 6:00 and I have to pick me up at 6:30\nPlease confirm if you would like me to send this message."
+    },
+    {
+      "id": 103,
+      "timestamp": "2026-06-13T16:29:33.331959+00:00",
+      "command": "ok send it",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "Message sent successfully to Papa."
+    },
+    {
+      "id": 104,
+      "timestamp": "2026-06-13T16:31:11.958880+00:00",
+      "command": "open WhatsApp",
+      "intent": "structured.command",
+      "status": "ok",
+      "message": "Opening whatsapp."
+    },
+    {
+      "id": 105,
+      "timestamp": "2026-06-13T16:31:19.926895+00:00",
+      "command": "close WhatsApp",
+      "intent": "structured.command",
+      "status": "ok",
+      "message": "Closed 2 whatsapp window(s)."
+    },
+    {
+      "id": 106,
+      "timestamp": "2026-06-13T16:31:40.908110+00:00",
+      "command": "video",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 107,
+      "timestamp": "2026-06-13T16:36:13.696188+00:00",
+      "command": "open WhatsApp and delete the last message from papa",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "Who would you like to send the message to?"
+    },
+    {
+      "id": 108,
+      "timestamp": "2026-06-13T16:36:52.911464+00:00",
+      "command": "to papa",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "What message would you like to send?"
+    },
+    {
+      "id": 109,
+      "timestamp": "2026-06-13T16:37:10.772977+00:00",
+      "command": "nothing just tell him like I will be doing great in my life and definitely I'll crack the name with exam next you",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "Recipient: Papa\nMessage: nothing just tell him like I will be doing great in my life and definitely I'll crack the name with exam next you\nPlease confirm if you would like me to send this message."
+    },
+    {
+      "id": 110,
+      "timestamp": "2026-06-13T16:37:23.904736+00:00",
+      "command": "no",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "Okay, I cancelled the WhatsApp message."
+    },
+    {
+      "id": 111,
+      "timestamp": "2026-06-13T16:37:33.981092+00:00",
+      "command": "last message from papa",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 112,
+      "timestamp": "2026-06-13T16:38:51.448868+00:00",
+      "command": "best places as on WhatsApp",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 113,
+      "timestamp": "2026-06-13T16:40:59.213563+00:00",
+      "command": "delete the last message from papa",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 114,
+      "timestamp": "2026-06-13T16:41:13.675391+00:00",
+      "command": "open WhatsApp and delete the last message from papa",
+      "intent": "messaging.whatsapp_delete_last",
+      "status": "ok",
+      "message": "Opened WhatsApp chat for Papa using native. For safety, I will not delete automatically from voice. Please confirm the last outgoing message visually before deleting it."
+    },
+    {
+      "id": 115,
+      "timestamp": "2026-06-13T16:41:36.649655+00:00",
+      "command": "yes delete it",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 116,
+      "timestamp": "2026-06-13T16:43:05.690034+00:00",
+      "command": "Garden next",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 117,
+      "timestamp": "2026-06-13T16:43:13.482263+00:00",
+      "command": "I tell you to choose the WhatsApp delete options Melbourne",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 118,
+      "timestamp": "2026-06-13T16:43:28.923003+00:00",
+      "command": "I am going to",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 119,
+      "timestamp": "2026-06-13T16:44:13.817144+00:00",
+      "command": "open WhatsApp and delete the last message from papa",
+      "intent": "messaging.whatsapp_delete_last",
+      "status": "ok",
+      "message": "Opened WhatsApp chat for Papa using native. Move your mouse over the last outgoing message you want to delete, then say yes delete it. I will only open the message menu for safety."
+    },
+    {
+      "id": 120,
+      "timestamp": "2026-06-13T16:44:46.938820+00:00",
+      "command": "yes delete it",
+      "intent": "messaging.whatsapp_delete_last",
+      "status": "ok",
+      "message": "I opened the message menu. Please choose Delete, then choose Delete for me or Delete for everyone in WhatsApp."
+    },
+    {
+      "id": 121,
+      "timestamp": "2026-06-13T16:45:08.723787+00:00",
+      "command": "yes delete it",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 122,
+      "timestamp": "2026-06-13T16:46:02.293751+00:00",
+      "command": "open email and send message to Modi at the rate gmail.com",
+      "intent": "structured.compound",
+      "status": "ok",
+      "message": "Opening email. I did not understand that command."
+    },
+    {
+      "id": 123,
+      "timestamp": "2026-06-13T17:05:05.466279+00:00",
+      "command": "chrome",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 124,
+      "timestamp": "2026-06-13T17:05:10.626737+00:00",
+      "command": "Pitu",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 125,
+      "timestamp": "2026-06-13T17:05:16.284920+00:00",
+      "command": "P2",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 126,
+      "timestamp": "2026-06-13T17:05:54.984012+00:00",
+      "command": "switch to crow",
+      "intent": "window.switch_to_app",
+      "status": "ok",
+      "message": "Switching to crow."
+    },
+    {
+      "id": 127,
+      "timestamp": "2026-06-13T17:06:04.075673+00:00",
+      "command": "2 crore",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 128,
+      "timestamp": "2026-06-13T17:06:20.280242+00:00",
+      "command": "switch to Chrome",
+      "intent": "window.switch_to_app",
+      "status": "ok",
+      "message": "Switching to chrome."
+    },
+    {
+      "id": 129,
+      "timestamp": "2026-06-13T17:06:33.587520+00:00",
+      "command": "snap window left",
+      "intent": "structured.command",
+      "status": "ok",
+      "message": "Moved window to left split."
+    },
+    {
+      "id": 130,
+      "timestamp": "2026-06-13T17:06:47.727654+00:00",
+      "command": "take a screenshot",
+      "intent": "compound",
+      "status": "failed",
+      "message": "Could not understand command Screenshot saved: C:\\Users\\DELL\\Pictures\\JarvisScreenshots\\[redacted].png"
+    },
+    {
+      "id": 131,
+      "timestamp": "2026-06-13T17:08:02.039350+00:00",
+      "command": "screenshot selected area",
+      "intent": "screenshot.capture",
+      "status": "failed",
+      "message": "I could not do that: No selected screenshot appeared on the clipboard."
+    },
+    {
+      "id": 132,
+      "timestamp": "2026-06-13T17:08:09.807290+00:00",
+      "command": "evolve beautiful",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 133,
+      "timestamp": "2026-06-13T17:08:17.045010+00:00",
+      "command": "Krishna bhagwan",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 134,
+      "timestamp": "2026-06-13T17:11:38.832093+00:00",
+      "command": "save page as PDF",
+      "intent": "browser.save_pdf",
+      "status": "ok",
+      "message": "Saving this page as PDF: C:\\Users\\DELL\\Downloads\\page-20260613-224136.pdf"
+    },
+    {
+      "id": 135,
+      "timestamp": "2026-06-13T17:15:32.095129+00:00",
+      "command": "minimise window",
+      "intent": "structured.command",
+      "status": "ok",
+      "message": "Minimized the active window."
+    },
+    {
+      "id": 136,
+      "timestamp": "2026-06-13T17:15:36.265194+00:00",
+      "command": "minimise window",
+      "intent": "structured.command",
+      "status": "ok",
+      "message": "Minimized the active window."
+    },
+    {
+      "id": 137,
+      "timestamp": "2026-06-13T17:15:43.993977+00:00",
+      "command": "close File Explorer",
+      "intent": "structured.command",
+      "status": "ok",
+      "message": "Closed 1 file explorer window(s)."
+    }
+  ],
+  "command_history": [
+    {
+      "id": 1,
+      "timestamp": "2026-05-09T08:12:11.251774+00:00",
+      "command": "pause music",
+      "intent": "media.pause",
+      "status": "ok",
+      "message": "Paused music."
+    },
+    {
+      "id": 2,
+      "timestamp": "2026-05-09T08:12:16.081011+00:00",
+      "command": "play music",
+      "intent": "media.play",
+      "status": "ok",
+      "message": "Music is already playing."
+    },
+    {
+      "id": 3,
+      "timestamp": "2026-05-09T08:12:29.143170+00:00",
+      "command": "start music",
+      "intent": "structured.command",
+      "status": "ok",
+      "message": "Opening music."
+    },
+    {
+      "id": 4,
+      "timestamp": "2026-05-09T08:12:36.927041+00:00",
+      "command": "play",
+      "intent": "media.play",
+      "status": "ok",
+      "message": "Resumed music."
+    },
+    {
+      "id": 5,
+      "timestamp": "2026-05-09T08:12:42.104470+00:00",
+      "command": "next",
+      "intent": "media.next_track",
+      "status": "ok",
+      "message": "Next track."
+    },
+    {
+      "id": 6,
+      "timestamp": "2026-05-09T08:12:54.501117+00:00",
+      "command": "play",
+      "intent": "media.play",
+      "status": "ok",
+      "message": "Resumed music."
+    },
+    {
+      "id": 7,
+      "timestamp": "2026-05-09T08:13:01.516582+00:00",
+      "command": "pause it",
+      "intent": "media.pause",
+      "status": "ok",
+      "message": "Paused music (best effort)."
+    },
+    {
+      "id": 8,
+      "timestamp": "2026-05-09T08:13:13.991446+00:00",
+      "command": "play next",
+      "intent": "media.play_song",
+      "status": "ok",
+      "message": "Playing next on YouTube."
+    },
+    {
+      "id": 9,
+      "timestamp": "2026-05-09T08:13:27.439987+00:00",
+      "command": "play previous",
+      "intent": "media.play_song",
+      "status": "ok",
+      "message": "Playing previous on YouTube."
+    },
+    {
+      "id": 10,
+      "timestamp": "2026-05-09T08:27:49.024147+00:00",
+      "command": "of course that's a great opportunity and a classical invoice control system",
+      "intent": "structured.compound",
+      "status": "ok",
+      "message": "I did not understand that command. I did not understand that command."
+    },
+    {
+      "id": 11,
+      "timestamp": "2026-05-09T08:27:56.881272+00:00",
+      "command": "hey you are facing service condition combined",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 12,
+      "timestamp": "2026-05-09T08:28:00.177517+00:00",
+      "command": "page update download",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 13,
+      "timestamp": "2026-05-09T08:28:03.543807+00:00",
+      "command": "Nagaland",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 14,
+      "timestamp": "2026-05-09T08:28:07.688451+00:00",
+      "command": "Satta Matka",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 15,
+      "timestamp": "2026-05-09T08:29:31.088909+00:00",
+      "command": "play Rang Sharbaton Ka",
+      "intent": "media.play_song",
+      "status": "ok",
+      "message": "Playing rang sharbaton ka on YouTube."
+    },
+    {
+      "id": 16,
+      "timestamp": "2026-05-09T08:29:45.889161+00:00",
+      "command": "pause the music",
+      "intent": "media.pause",
+      "status": "ok",
+      "message": "Paused music."
+    },
+    {
+      "id": 17,
+      "timestamp": "2026-05-09T08:29:58.000577+00:00",
+      "command": "make a call option",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 18,
+      "timestamp": "2026-05-09T08:30:03.740613+00:00",
+      "command": "resume",
+      "intent": "media.play",
+      "status": "failed",
+      "message": "I could not do that: 'AssistantMemory' object has no attribute 'get_media_state'"
+    },
+    {
+      "id": 19,
+      "timestamp": "2026-05-09T08:30:21.043040+00:00",
+      "command": "play",
+      "intent": "media.play",
+      "status": "failed",
+      "message": "I could not do that: 'AssistantMemory' object has no attribute 'get_media_state'"
+    },
+    {
+      "id": 20,
+      "timestamp": "2026-05-09T08:30:36.055493+00:00",
+      "command": "play",
+      "intent": "media.play",
+      "status": "failed",
+      "message": "I could not do that: 'AssistantMemory' object has no attribute 'get_media_state'"
+    },
+    {
+      "id": 21,
+      "timestamp": "2026-05-09T08:30:56.479347+00:00",
+      "command": "play",
+      "intent": "media.play",
+      "status": "failed",
+      "message": "I could not do that: 'AssistantMemory' object has no attribute 'get_media_state'"
+    },
+    {
+      "id": 22,
+      "timestamp": "2026-05-09T08:34:22.925110+00:00",
+      "command": "play random music",
+      "intent": "media.play_song",
+      "status": "ok",
+      "message": "Playing random music on YouTube."
+    },
+    {
+      "id": 23,
+      "timestamp": "2026-05-09T08:34:43.775710+00:00",
+      "command": "pause the music",
+      "intent": "media.pause",
+      "status": "ok",
+      "message": "Paused music."
+    },
+    {
+      "id": 24,
+      "timestamp": "2026-05-09T08:34:51.178173+00:00",
+      "command": "Resume the music",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 25,
+      "timestamp": "2026-05-09T08:34:58.221747+00:00",
+      "command": "play the music",
+      "intent": "media.play_song",
+      "status": "ok",
+      "message": "Playing the music on YouTube."
+    },
+    {
+      "id": 26,
+      "timestamp": "2026-05-09T08:35:25.745532+00:00",
+      "command": "play",
+      "intent": "media.play",
+      "status": "ok",
+      "message": "Playing music on YouTube."
+    },
+    {
+      "id": 27,
+      "timestamp": "2026-05-09T08:35:55.163550+00:00",
+      "command": "pause it",
+      "intent": "media.pause",
+      "status": "ok",
+      "message": "Paused music."
+    },
+    {
+      "id": 28,
+      "timestamp": "2026-05-09T08:36:09.032177+00:00",
+      "command": "playit",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 29,
+      "timestamp": "2026-05-09T08:36:13.453399+00:00",
+      "command": "play",
+      "intent": "media.play",
+      "status": "ok",
+      "message": "Resumed music."
+    },
+    {
+      "id": 30,
+      "timestamp": "2026-05-09T08:36:59.654319+00:00",
+      "command": "volume to 30%",
+      "intent": "structured.command",
+      "status": "ok",
+      "message": "Volume set to 30 percent."
+    },
+    {
+      "id": 31,
+      "timestamp": "2026-05-09T08:37:11.861747+00:00",
+      "command": "stop it",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 32,
+      "timestamp": "2026-05-09T08:37:15.996459+00:00",
+      "command": "pause it",
+      "intent": "media.pause",
+      "status": "ok",
+      "message": "Paused music."
+    },
+    {
+      "id": 33,
+      "timestamp": "2026-05-09T08:37:26.368390+00:00",
+      "command": "plate",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 34,
+      "timestamp": "2026-05-09T08:37:44.199540+00:00",
+      "command": "play",
+      "intent": "media.play",
+      "status": "ok",
+      "message": "Resumed music."
+    },
+    {
+      "id": 35,
+      "timestamp": "2026-05-09T08:37:48.349524+00:00",
+      "command": "play",
+      "intent": "media.play",
+      "status": "ok",
+      "message": "Music is already playing."
+    },
+    {
+      "id": 36,
+      "timestamp": "2026-05-09T08:37:51.822729+00:00",
+      "command": "stop",
+      "intent": "assistant.exit",
+      "status": "ok",
+      "message": "Goodbye."
+    },
+    {
+      "id": 37,
+      "timestamp": "2026-05-09T08:55:30.585824+00:00",
+      "command": "play music",
+      "intent": "media.play",
+      "status": "ok",
+      "message": "Resumed music."
+    },
+    {
+      "id": 38,
+      "timestamp": "2026-05-09T08:55:37.256627+00:00",
+      "command": "play music",
+      "intent": "media.play",
+      "status": "ok",
+      "message": "Resumed music."
+    },
+    {
+      "id": 39,
+      "timestamp": "2026-05-09T08:56:01.614607+00:00",
+      "command": "play Radhe Radhe",
+      "intent": "media.play_song",
+      "status": "ok",
+      "message": "Playing radhe radhe on YouTube."
+    },
+    {
+      "id": 40,
+      "timestamp": "2026-05-09T08:56:10.003994+00:00",
+      "command": "stop the music",
+      "intent": "media.stop",
+      "status": "ok",
+      "message": "Stopped music."
+    },
+    {
+      "id": 41,
+      "timestamp": "2026-05-09T08:56:15.235236+00:00",
+      "command": "Resume the music",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 42,
+      "timestamp": "2026-05-09T08:56:21.487316+00:00",
+      "command": "plate",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 43,
+      "timestamp": "2026-05-09T08:56:32.063075+00:00",
+      "command": "play it",
+      "intent": "media.play_song",
+      "status": "ok",
+      "message": "Playing it on YouTube."
+    },
+    {
+      "id": 44,
+      "timestamp": "2026-05-09T08:59:55.823996+00:00",
+      "command": "open YouTube and play Radhe Radhe",
+      "intent": "structured.compound",
+      "status": "ok",
+      "message": "Opening youtube. I did not understand that command."
+    },
+    {
+      "id": 45,
+      "timestamp": "2026-05-09T09:00:26.249039+00:00",
+      "command": "play Radhe Radhe",
+      "intent": "media.play_song",
+      "status": "ok",
+      "message": "Playing radhe radhe on YouTube."
+    },
+    {
+      "id": 46,
+      "timestamp": "2026-05-09T09:00:32.932875+00:00",
+      "command": "stop the music",
+      "intent": "media.stop",
+      "status": "ok",
+      "message": "Stopped music."
+    },
+    {
+      "id": 47,
+      "timestamp": "2026-05-09T09:00:47.588791+00:00",
+      "command": "stop it",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 48,
+      "timestamp": "2026-05-09T09:00:52.227526+00:00",
+      "command": "pause it",
+      "intent": "media.pause",
+      "status": "ok",
+      "message": "Paused music."
+    },
+    {
+      "id": 49,
+      "timestamp": "2026-05-09T09:01:06.349632+00:00",
+      "command": "play it",
+      "intent": "media.play_song",
+      "status": "ok",
+      "message": "Playing it on YouTube."
+    },
+    {
+      "id": 50,
+      "timestamp": "2026-05-09T09:04:14.993237+00:00",
+      "command": "play Radhe Radhe",
+      "intent": "media.play_song",
+      "status": "ok",
+      "message": "Playing radhe radhe on YouTube."
+    },
+    {
+      "id": 51,
+      "timestamp": "2026-05-09T09:04:21.632162+00:00",
+      "command": "pause it",
+      "intent": "media.pause",
+      "status": "ok",
+      "message": "Paused music."
+    },
+    {
+      "id": 52,
+      "timestamp": "2026-05-09T09:04:29.333609+00:00",
+      "command": "play that",
+      "intent": "media.play",
+      "status": "failed",
+      "message": "I could not do that: name '[redacted]' is not defined"
+    },
+    {
+      "id": 53,
+      "timestamp": "2026-05-09T09:04:51.727629+00:00",
+      "command": "play",
+      "intent": "media.play",
+      "status": "failed",
+      "message": "I could not do that: name '[redacted]' is not defined"
+    },
+    {
+      "id": 54,
+      "timestamp": "2026-05-09T09:05:12.618319+00:00",
+      "command": "what is business start music is not defined",
+      "intent": "structured.command",
+      "status": "ok",
+      "message": "Opening music is not defined."
+    },
+    {
+      "id": 55,
+      "timestamp": "2026-05-09T09:05:23.480016+00:00",
+      "command": "play the song",
+      "intent": "media.play",
+      "status": "failed",
+      "message": "I could not do that: name '[redacted]' is not defined"
+    },
+    {
+      "id": 56,
+      "timestamp": "2026-05-09T09:06:56.141757+00:00",
+      "command": "call to a non existing function",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 57,
+      "timestamp": "2026-05-09T09:07:04.295947+00:00",
+      "command": "and proper memory status updates like how the past tense negative works",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 58,
+      "timestamp": "2026-05-09T09:07:33.121515+00:00",
+      "command": "play Mahabharat",
+      "intent": "media.play_song",
+      "status": "ok",
+      "message": "Playing mahabharat on YouTube."
+    },
+    {
+      "id": 59,
+      "timestamp": "2026-05-09T09:07:50.009558+00:00",
+      "command": "pause it",
+      "intent": "media.pause",
+      "status": "ok",
+      "message": "Paused music."
+    },
+    {
+      "id": 60,
+      "timestamp": "2026-05-09T09:08:04.115354+00:00",
+      "command": "play that",
+      "intent": "media.play",
+      "status": "ok",
+      "message": "Resumed music."
+    },
+    {
+      "id": 61,
+      "timestamp": "2026-05-09T09:08:12.603617+00:00",
+      "command": "respect",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 62,
+      "timestamp": "2026-05-09T09:09:14.156319+00:00",
+      "command": "open media player",
+      "intent": "structured.command",
+      "status": "ok",
+      "message": "Opening media player."
+    },
+    {
+      "id": 63,
+      "timestamp": "2026-05-09T09:09:35.507674+00:00",
+      "command": "play it",
+      "intent": "media.play",
+      "status": "ok",
+      "message": "Resumed music."
+    },
+    {
+      "id": 64,
+      "timestamp": "2026-05-09T09:09:42.655247+00:00",
+      "command": "play next",
+      "intent": "media.play_song",
+      "status": "ok",
+      "message": "Playing next on YouTube."
+    },
+    {
+      "id": 65,
+      "timestamp": "2026-06-13T15:36:37.813595+00:00",
+      "command": "open YouTube and play Radhe Radhe and also open Chrome open amazon.com",
+      "intent": "structured.compound",
+      "status": "ok",
+      "message": "Opening youtube. I did not understand that command. Opening chrome open amazon.com."
+    },
+    {
+      "id": 66,
+      "timestamp": "2026-06-13T15:37:09.251463+00:00",
+      "command": "I asked you to open Chrome and amazon.com",
+      "intent": "structured.compound",
+      "status": "ok",
+      "message": "Opening chrome. I did not understand that command."
+    },
+    {
+      "id": 67,
+      "timestamp": "2026-06-13T15:37:24.047572+00:00",
+      "command": "open amazon.com",
+      "intent": "structured.command",
+      "status": "ok",
+      "message": "Opening amazon.com."
+    },
+    {
+      "id": 68,
+      "timestamp": "2026-06-13T15:37:43.351200+00:00",
+      "command": "play Radhe Radhe",
+      "intent": "media.play_song",
+      "status": "ok",
+      "message": "Playing radhe radhe on YouTube."
+    },
+    {
+      "id": 69,
+      "timestamp": "2026-06-13T15:43:46.592948+00:00",
+      "command": "WhatsApp",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 70,
+      "timestamp": "2026-06-13T15:44:07.223409+00:00",
+      "command": "understand the user Responsibility in the context of structure and natural language in",
+      "intent": "structured.compound",
+      "status": "ok",
+      "message": "I did not understand that command. I did not understand that command."
+    },
+    {
+      "id": 71,
+      "timestamp": "2026-06-13T15:44:16.214813+00:00",
+      "command": "Ram Singh Happy Birthday to Sara",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 72,
+      "timestamp": "2026-06-13T15:44:29.501603+00:00",
+      "command": "after 15 minutes in WhatsApp automatically located in search for correct contact when the chat with the contact this time",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 73,
+      "timestamp": "2026-06-13T15:44:47.429196+00:00",
+      "command": "the system must be asking for the missing information instead of restarting the entire field including",
+      "intent": "structured.command",
+      "status": "ok",
+      "message": "System control executed: restart."
+    },
+    {
+      "id": 74,
+      "timestamp": "2026-06-13T16:02:14.661105+00:00",
+      "command": "open WhatsApp and send message to John hai",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I couldn't find a WhatsApp contact named 'John hai'. Please verify the name or choose another contact."
+    },
+    {
+      "id": 75,
+      "timestamp": "2026-06-13T16:02:30.792965+00:00",
+      "command": "I could find my WhatsApp contact number",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I couldn't find a WhatsApp contact named 'I could find my WhatsApp contact number'. Please verify the name or choose another contact."
+    },
+    {
+      "id": 76,
+      "timestamp": "2026-06-13T16:02:48.826726+00:00",
+      "command": "WhatsApp message",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I couldn't find a WhatsApp contact named 'WhatsApp message'. Please verify the name or choose another contact."
+    },
+    {
+      "id": 77,
+      "timestamp": "2026-06-13T16:02:56.793764+00:00",
+      "command": "send a WhatsApp message",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I couldn't find a WhatsApp contact named 'send a WhatsApp message'. Please verify the name or choose another contact."
+    },
+    {
+      "id": 78,
+      "timestamp": "2026-06-13T16:03:15.881749+00:00",
+      "command": "tell Rahul I'll be late",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I couldn't find a WhatsApp contact named 'tell Rahul I'll be late'. Please verify the name or choose another contact."
+    },
+    {
+      "id": 79,
+      "timestamp": "2026-06-13T16:05:05.053358+00:00",
+      "command": "send Arjun that I'll be late",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I couldn't find a WhatsApp contact named 'send Arjun that I'll be late'. Please verify the name or choose another contact."
+    },
+    {
+      "id": 80,
+      "timestamp": "2026-06-13T16:05:30.927789+00:00",
+      "command": "send Arjun Singh I'll be early today",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I couldn't find a WhatsApp contact named 'send Arjun Singh I'll be early today'. Please verify the name or choose another contact."
+    },
+    {
+      "id": 81,
+      "timestamp": "2026-06-13T16:06:10.542691+00:00",
+      "command": "yeah I confirm it",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I couldn't find a WhatsApp contact named 'yeah I confirm it'. Please verify the name or choose another contact."
+    },
+    {
+      "id": 82,
+      "timestamp": "2026-06-13T16:06:34.613009+00:00",
+      "command": "Bajrangi transmission",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I couldn't find a WhatsApp contact named 'Bajrangi transmission'. Please verify the name or choose another contact."
+    },
+    {
+      "id": 83,
+      "timestamp": "2026-06-13T16:07:02.918129+00:00",
+      "command": "there are two features for the short form and the more natural farming method for past life",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I couldn't find a WhatsApp contact named 'there are two features for the short form and the more natural farming method for past life'. Please verify the name or choose another contact."
+    },
+    {
+      "id": 84,
+      "timestamp": "2026-06-13T16:07:13.437490+00:00",
+      "command": "contact",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I couldn't find a WhatsApp contact named 'contact'. Please verify the name or choose another contact."
+    },
+    {
+      "id": 85,
+      "timestamp": "2026-06-13T16:07:19.161550+00:00",
+      "command": "without exposing the input in",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I couldn't find a WhatsApp contact named 'without exposing the input in'. Please verify the name or choose another contact."
+    },
+    {
+      "id": 86,
+      "timestamp": "2026-06-13T16:07:24.310184+00:00",
+      "command": "wallpaper talking",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I couldn't find a WhatsApp contact named 'wallpaper talking'. Please verify the name or choose another contact."
+    },
+    {
+      "id": 87,
+      "timestamp": "2026-06-13T16:07:36.768032+00:00",
+      "command": "now I am testing the exact Voice Translator",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I couldn't find a WhatsApp contact named 'now I am testing the exact Voice Translator'. Please verify the name or choose another contact."
+    },
+    {
+      "id": 88,
+      "timestamp": "2026-06-13T16:08:37.841878+00:00",
+      "command": "we will be playing football",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I couldn't find a WhatsApp contact named 'we will be playing football'. Please verify the name or choose another contact."
+    },
+    {
+      "id": 89,
+      "timestamp": "2026-06-13T16:08:54.564931+00:00",
+      "command": "send Arjun we will be playing football",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I still need a valid WhatsApp contact before I can send it."
+    },
+    {
+      "id": 90,
+      "timestamp": "2026-06-13T16:09:14.718858+00:00",
+      "command": "show me the valid WhatsApp contact number",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I couldn't find a WhatsApp contact named 'show me the valid WhatsApp contact number'. Please verify the name or choose another contact."
+    },
+    {
+      "id": 91,
+      "timestamp": "2026-06-13T16:09:31.406305+00:00",
+      "command": "send Arjun Singh that we will be playing football today",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "Recipient: Arjun Singh\nMessage: that we will be playing football today\nPlease confirm if you would like me to send this message."
+    },
+    {
+      "id": 92,
+      "timestamp": "2026-06-13T16:09:46.419860+00:00",
+      "command": "yes I confirm it",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "Message sent successfully to Arjun Singh."
+    },
+    {
+      "id": 93,
+      "timestamp": "2026-06-13T16:11:11.812674+00:00",
+      "command": "ok tell papa that I'll be coming to my today",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 94,
+      "timestamp": "2026-06-13T16:13:16.285207+00:00",
+      "command": "ok tell papa that I'll be arriving today at 6:00",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "Recipient: Papa\nMessage: I'll be arriving today at 6:00\nPlease confirm if you would like me to send this message."
+    },
+    {
+      "id": 95,
+      "timestamp": "2026-06-13T16:13:27.910233+00:00",
+      "command": "yeah confirm it",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "Message sent successfully to Papa."
+    },
+    {
+      "id": 96,
+      "timestamp": "2026-06-13T16:19:01.342375+00:00",
+      "command": "speed test",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 97,
+      "timestamp": "2026-06-13T16:21:28.483267+00:00",
+      "command": "open WhatsApp and send the message to papa I'll be arriving today",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I couldn't find a WhatsApp contact named 'papa I'll be arriving today'. Please verify the name or choose another contact."
+    },
+    {
+      "id": 98,
+      "timestamp": "2026-06-13T16:21:41.455400+00:00",
+      "command": "send message to papa I'll be arriving today",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "I still need a valid WhatsApp contact before I can send it."
+    },
+    {
+      "id": 99,
+      "timestamp": "2026-06-13T16:21:51.055374+00:00",
+      "command": "send papa I'll be arriving today",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "Recipient: Papa\nMessage: I'll be arriving today\nPlease confirm if you would like me to send this message."
+    },
+    {
+      "id": 100,
+      "timestamp": "2026-06-13T16:22:09.082246+00:00",
+      "command": "yes I confirm it",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "Message sent successfully to Papa."
+    },
+    {
+      "id": 101,
+      "timestamp": "2026-06-13T16:24:50.407705+00:00",
+      "command": "mobile WhatsApp",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 102,
+      "timestamp": "2026-06-13T16:29:17.726342+00:00",
+      "command": "send message to papa I'll be arriving today at 6:00 and I have to pick me up at 6:30",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "Recipient: Papa\nMessage: I'll be arriving today at 6:00 and I have to pick me up at 6:30\nPlease confirm if you would like me to send this message."
+    },
+    {
+      "id": 103,
+      "timestamp": "2026-06-13T16:29:33.331959+00:00",
+      "command": "ok send it",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "Message sent successfully to Papa."
+    },
+    {
+      "id": 104,
+      "timestamp": "2026-06-13T16:31:11.958880+00:00",
+      "command": "open WhatsApp",
+      "intent": "structured.command",
+      "status": "ok",
+      "message": "Opening whatsapp."
+    },
+    {
+      "id": 105,
+      "timestamp": "2026-06-13T16:31:19.926895+00:00",
+      "command": "close WhatsApp",
+      "intent": "structured.command",
+      "status": "ok",
+      "message": "Closed 2 whatsapp window(s)."
+    },
+    {
+      "id": 106,
+      "timestamp": "2026-06-13T16:31:40.908110+00:00",
+      "command": "video",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 107,
+      "timestamp": "2026-06-13T16:36:13.696188+00:00",
+      "command": "open WhatsApp and delete the last message from papa",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "Who would you like to send the message to?"
+    },
+    {
+      "id": 108,
+      "timestamp": "2026-06-13T16:36:52.911464+00:00",
+      "command": "to papa",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "What message would you like to send?"
+    },
+    {
+      "id": 109,
+      "timestamp": "2026-06-13T16:37:10.772977+00:00",
+      "command": "nothing just tell him like I will be doing great in my life and definitely I'll crack the name with exam next you",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "Recipient: Papa\nMessage: nothing just tell him like I will be doing great in my life and definitely I'll crack the name with exam next you\nPlease confirm if you would like me to send this message."
+    },
+    {
+      "id": 110,
+      "timestamp": "2026-06-13T16:37:23.904736+00:00",
+      "command": "no",
+      "intent": "messaging.whatsapp",
+      "status": "ok",
+      "message": "Okay, I cancelled the WhatsApp message."
+    },
+    {
+      "id": 111,
+      "timestamp": "2026-06-13T16:37:33.981092+00:00",
+      "command": "last message from papa",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 112,
+      "timestamp": "2026-06-13T16:38:51.448868+00:00",
+      "command": "best places as on WhatsApp",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 113,
+      "timestamp": "2026-06-13T16:40:59.213563+00:00",
+      "command": "delete the last message from papa",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 114,
+      "timestamp": "2026-06-13T16:41:13.675391+00:00",
+      "command": "open WhatsApp and delete the last message from papa",
+      "intent": "messaging.whatsapp_delete_last",
+      "status": "ok",
+      "message": "Opened WhatsApp chat for Papa using native. For safety, I will not delete automatically from voice. Please confirm the last outgoing message visually before deleting it."
+    },
+    {
+      "id": 115,
+      "timestamp": "2026-06-13T16:41:36.649655+00:00",
+      "command": "yes delete it",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 116,
+      "timestamp": "2026-06-13T16:43:05.690034+00:00",
+      "command": "Garden next",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 117,
+      "timestamp": "2026-06-13T16:43:13.482263+00:00",
+      "command": "I tell you to choose the WhatsApp delete options Melbourne",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 118,
+      "timestamp": "2026-06-13T16:43:28.923003+00:00",
+      "command": "I am going to",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 119,
+      "timestamp": "2026-06-13T16:44:13.817144+00:00",
+      "command": "open WhatsApp and delete the last message from papa",
+      "intent": "messaging.whatsapp_delete_last",
+      "status": "ok",
+      "message": "Opened WhatsApp chat for Papa using native. Move your mouse over the last outgoing message you want to delete, then say yes delete it. I will only open the message menu for safety."
+    },
+    {
+      "id": 120,
+      "timestamp": "2026-06-13T16:44:46.938820+00:00",
+      "command": "yes delete it",
+      "intent": "messaging.whatsapp_delete_last",
+      "status": "ok",
+      "message": "I opened the message menu. Please choose Delete, then choose Delete for me or Delete for everyone in WhatsApp."
+    },
+    {
+      "id": 121,
+      "timestamp": "2026-06-13T16:45:08.723787+00:00",
+      "command": "yes delete it",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 122,
+      "timestamp": "2026-06-13T16:46:02.293751+00:00",
+      "command": "open email and send message to Modi at the rate gmail.com",
+      "intent": "structured.compound",
+      "status": "ok",
+      "message": "Opening email. I did not understand that command."
+    },
+    {
+      "id": 123,
+      "timestamp": "2026-06-13T17:05:05.466279+00:00",
+      "command": "chrome",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 124,
+      "timestamp": "2026-06-13T17:05:10.626737+00:00",
+      "command": "Pitu",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 125,
+      "timestamp": "2026-06-13T17:05:16.284920+00:00",
+      "command": "P2",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 126,
+      "timestamp": "2026-06-13T17:05:54.984012+00:00",
+      "command": "switch to crow",
+      "intent": "window.switch_to_app",
+      "status": "ok",
+      "message": "Switching to crow."
+    },
+    {
+      "id": 127,
+      "timestamp": "2026-06-13T17:06:04.075673+00:00",
+      "command": "2 crore",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 128,
+      "timestamp": "2026-06-13T17:06:20.280242+00:00",
+      "command": "switch to Chrome",
+      "intent": "window.switch_to_app",
+      "status": "ok",
+      "message": "Switching to chrome."
+    },
+    {
+      "id": 129,
+      "timestamp": "2026-06-13T17:06:33.587520+00:00",
+      "command": "snap window left",
+      "intent": "structured.command",
+      "status": "ok",
+      "message": "Moved window to left split."
+    },
+    {
+      "id": 130,
+      "timestamp": "2026-06-13T17:06:47.727654+00:00",
+      "command": "take a screenshot",
+      "intent": "compound",
+      "status": "failed",
+      "message": "Could not understand command Screenshot saved: C:\\Users\\DELL\\Pictures\\JarvisScreenshots\\[redacted].png"
+    },
+    {
+      "id": 131,
+      "timestamp": "2026-06-13T17:08:02.039350+00:00",
+      "command": "screenshot selected area",
+      "intent": "screenshot.capture",
+      "status": "failed",
+      "message": "I could not do that: No selected screenshot appeared on the clipboard."
+    },
+    {
+      "id": 132,
+      "timestamp": "2026-06-13T17:08:09.807290+00:00",
+      "command": "evolve beautiful",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 133,
+      "timestamp": "2026-06-13T17:08:17.045010+00:00",
+      "command": "Krishna bhagwan",
+      "intent": "structured.unknown",
+      "status": "failed",
+      "message": "Could not understand command"
+    },
+    {
+      "id": 134,
+      "timestamp": "2026-06-13T17:11:38.832093+00:00",
+      "command": "save page as PDF",
+      "intent": "browser.save_pdf",
+      "status": "ok",
+      "message": "Saving this page as PDF: C:\\Users\\DELL\\Downloads\\page-20260613-224136.pdf"
+    },
+    {
+      "id": 135,
+      "timestamp": "2026-06-13T17:15:32.095129+00:00",
+      "command": "minimise window",
+      "intent": "structured.command",
+      "status": "ok",
+      "message": "Minimized the active window."
+    },
+    {
+      "id": 136,
+      "timestamp": "2026-06-13T17:15:36.265194+00:00",
+      "command": "minimise window",
+      "intent": "structured.command",
+      "status": "ok",
+      "message": "Minimized the active window."
+    },
+    {
+      "id": 137,
+      "timestamp": "2026-06-13T17:15:43.993977+00:00",
+      "command": "close File Explorer",
+      "intent": "structured.command",
+      "status": "ok",
+      "message": "Closed 1 file explorer window(s)."
+    }
+  ]
+}

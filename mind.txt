@@ -1,0 +1,52 @@
+=========================================
+   JARVIS ASSISTANT - CODE MIND MAP
+=========================================
+
+Jarvis Assistant (main.py)
+│
+├── Config & CLI
+│   ├── argparse: Run modes (--text, --once, --list-mics, --listen-test, etc.)
+│   └── config/settings.yaml: Stores STT/TTS config, saved sites, apps, and wake words.
+│
+├── Core Engine (core/)
+│   ├── command_parser.py (NLU via Regex/String Matching)
+│   │   ├── Intent Parsing (browser, media, system, clipboard)
+│   │   ├── Entity Extraction (e.g., extracting "youtube" from "open youtube")
+│   │   ├── Compound Commands ("open x and y")
+│   │   └── Normalization (stripping wake words, alias replacement)
+│   │
+│   ├── wake_word.py (Wake Word Detection)
+│   │   ├── Engine: speech_recognition (Google STT)
+│   │   ├── Calibration: Adjusts energy threshold for ambient noise
+│   │   └── Result: Detects "Igris" (and variations) and extracts subsequent commands.
+│   │
+│   ├── stt.py (Speech-to-Text)
+│   │   ├── Engine: Google (online) or Sphinx (offline)
+│   │   ├── PyAudio Microphone integration
+│   │   └── Audio to text transcription
+│   │
+│   └── tts.py (Text-to-Speech)
+│       └── Engine: pyttsx3 (SAPI5 on Windows, offline voice synthesis)
+│
+├── Action Handlers (actions/ & main.py execute_intent)
+│   ├── system.py
+│   │   ├── App Management (launching via PATH, Start Menu fallback)
+│   │   ├── Window Management (pygetwindow: minimize, maximize, cycle, snap)
+│   │   └── Screenshots (pyautogui, PIL ImageGrab)
+│   │
+│   ├── browser.py (Called in main.py)
+│   │   └── Opens URLs, manages tabs, searches engines, saves PDFs.
+│   │
+│   ├── media.py (Called in main.py)
+│   │   └── Hardware media control (Play, Pause, Mute, Volume, Tracks).
+│   │
+│   └── clipboard_snippets.py (Called in main.py)
+│       └── Pastes pre-configured text snippets (emails, addresses).
+│
+└── Utilities (utils/)
+    ├── hotkey_helpers.py
+    │   ├── Keyboard interaction via 'keyboard', 'pyautogui', and 'ctypes' (Windows API)
+    │   └── Timing/Delays (time.sleep)
+    │
+    └── web_automation.py
+        └── Reliable browser launching (webbrowser module + subprocess fallback)

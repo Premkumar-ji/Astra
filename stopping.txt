@@ -1,0 +1,50 @@
+================================================================================
+               LIMITATIONS AND BUGS STOPPING A "TRUE JARVIS"
+================================================================================
+
+While the current code works well as a command-and-control voice macro system, 
+several architectural limitations and potential bugs prevent it from being a 
+true, intelligent "Jarvis":
+
+1. Rigid NLU (Regex/Keyword reliance instead of LLM)
+   - Bug/Issue: The `CommandParser` uses hardcoded strings and regexes. Saying 
+     "Can you kindly close the active window?" will likely fail because it doesn't 
+     match `minimize window` or `close (.+) window`.
+   - Fix: Jarvis needs an LLM (like Gemini or OpenAI) to parse intent semantically 
+     rather than relying on exact regex patterns.
+
+2. Synchronous & Blocking Execution
+   - Bug/Issue: Everything runs sequentially on the main thread. If opening an 
+     app or searching YouTube takes 5 seconds, the assistant is entirely deaf 
+     during that time.
+   - Fix: Audio listening and command execution need to be decoupled using 
+     asyncio or multi-threading.
+
+3. Lack of Conversational Context
+   - Bug/Issue: The system is entirely stateless. You cannot say "Search for 
+     cats" followed by "Open the second link." It doesn't remember what it just 
+     did or what is currently on the screen.
+   - Fix: Implement a conversation history and screen-reading context.
+
+4. Fragile UI Automation (Race Conditions)
+   - Bug/Issue: Automating UI via `pyautogui` and `time.sleep(0.2)` is highly 
+     fragile. If a Windows notification pops up, or the user moves the mouse 
+     during `window.activate()`, the subsequent `Ctrl+W` or media key will hit 
+     the wrong application.
+   - Fix: Use robust OS-level APIs (like UIAutomation on Windows or AppleScript 
+     on Mac) instead of blind keyboard macros.
+
+5. Third-Party Library Limitations on Windows 11
+   - Bug/Issue: `pygetwindow` (used in `system.py`'s `_matching_windows`) 
+     notoriously struggles with modern Windows 10/11 UWP apps (like Calculator, 
+     modern Settings, or Edge sometimes). It may fail to find or focus them.
+   - Fix: Replace/Augment `pygetwindow` with `pywinauto` or direct `win32gui` calls.
+
+6. Unreliable App Launching Fallback
+   - Bug/Issue: In `system.py -> launch_app`, the Start Menu fallback explicitly 
+     simulates pressing the Windows key, typing text, and hitting Enter. If the 
+     machine is lagging, typing might miss letters, opening the wrong app.
+
+7. Missing Wake Word Interruption
+   - Bug/Issue: If Jarvis is speaking a long sentence (via `pyttsx3`), you cannot 
+     interrupt him. `pyttsx3.runAndWait()` blocks the thread.

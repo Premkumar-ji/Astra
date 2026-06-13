@@ -1,0 +1,109 @@
+# Jarvis Assistant settings
+structured_mode: true
+
+wake_word:
+  # Global control via environment variables:
+  # - WAKE_WORD_ENABLED (true/false)
+  # - WAKE_WORD_ENGINE
+  # - WAKE_WORD_WORD
+  enabled: true
+  engine: "speech_recognition"
+  word: "p2"
+
+  microphone_device_index:
+  # Speech recognizers can hear "P2" in a few different ways.
+  alternatives:
+    - "p two"
+    - "ptwo"
+    - "p to"
+    - "p tu"
+    - "p2"
+    - "hey p2"
+    - "hey p two"
+    - "pee two"
+    - "be two"
+    - "b2"
+  timeout:
+  phrase_time_limit: 6
+  ambient_duration: 0.25
+  dynamic_energy_threshold: false
+  energy_threshold: 100
+  calibration_energy_ratio: 0.65
+  pause_threshold: 1.0
+  phrase_threshold: 0.2
+  non_speaking_duration: 0.5
+  calibrate_each_time: false
+
+active_session:
+  # After the wake word is detected, commands keep working without saying P2
+  # again. Say "sleep" or "stop listening" to return to wake-word mode.
+  silence_retries_before_sleep: 0
+
+language: "en-US"
+
+speech_recognition:
+  # Uses SpeechRecognition's Google recognizer by default.
+  # Change to "sphinx" after installing pocketsphinx if you want offline STT.
+  engine: "google"
+  microphone_device_index: 1
+  timeout: 6
+  phrase_time_limit: 10
+  ambient_duration: 0.4
+  dynamic_energy_threshold: false
+  energy_threshold: 100
+  calibration_energy_ratio: 0.65
+  pause_threshold: 1.0
+  phrase_threshold: 0.2
+  non_speaking_duration: 0.5
+  calibrate_each_time: false
+
+tts:
+  enabled: true
+  engine: "pyttsx3"
+
+media:
+  default_source: "youtube"
+
+# Path to credentials directory (gitignored tokens / API keys)
+credentials_dir: "credentials"
+
+browser:
+  # For Edge use: "start msedge --inprivate"
+  # For Firefox use: "start firefox -private-window"
+  private_command: "start chrome --incognito"
+  scroll_amount: 6
+  search_engines:
+    google: "https://www.google.com/search?q={query}"
+    youtube: "https://www.youtube.com/results?search_query={query}"
+    amazon: "https://www.amazon.com/s?k={query}"
+  saved_sites:
+    google: "https://www.google.com"
+    youtube: "https://www.youtube.com"
+    amazon: "https://www.amazon.com"
+    github: "https://github.com"
+    bank: "https://www.example.com"
+    my bank: "https://www.example.com"
+  saved_tabs:
+    calendar: "https://calendar.google.com"
+    gmail: "https://mail.google.com"
+
+apps:
+  spotify: "start spotify"
+  chrome: "start chrome"
+  edge: "start msedge"
+  vs code: "code"
+  visual studio code: "code"
+  notepad: "notepad"
+  setting: "explorer ms-settings:"
+  settings: "explorer ms-settings:"
+
+snippets:
+  email: "you@example.com"
+  phone: "+1 555 0100"
+  address: "123 Example Street, City, State 00000"
+
+screenshots:
+  directory: "~/Pictures/JarvisScreenshots"
+
+pdf:
+  directory: "~/Downloads"

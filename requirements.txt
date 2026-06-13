@@ -1,0 +1,12 @@
+pyyaml
+SpeechRecognition
+PyAudio
+pyttsx3
+pyautogui
+pyperclip
+pygetwindow
+Pillow
+screen_brightness_control
+pycaw
+comtypes
+

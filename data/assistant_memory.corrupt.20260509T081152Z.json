@@ -1,0 +1,340 @@
+{
+  "media_state": {
+    "is_playing": false,
+    "is_paused": true,
+    "last_source": "youtube"
+  },
+  "current_work_task": {
+    "timestamp": "2026-05-09T08:11:34.069210+00:00",
+    "command": "what is domestic violence",
+    "intent": "structured.unknown",
+    "status": "ok",
+    "message": "Could not understand command"
+  },
+  "task_list": [
+    {
+      "timestamp": "2026-05-09T07:58:52.012152+00:00",
+      "command": "open vs code",
+      "intent": "structured.command",
+      "status": "ok",
+      "message": "Opening vs code."
+    },
+    {
+      "timestamp": "2026-05-09T07:58:57.350375+00:00",
+      "command": "close vs code",
+      "intent": "structured.command",
+      "status": "ok",
+      "message": "Closed 2 vs code window(s)."
+    },
+    {
+      "timestamp": "2026-05-09T07:59:08.485067+00:00",
+      "command": "open Notepad vs code Chrome and Microsoft edge",
+      "intent": "structured.compound",
+      "status": "ok",
+      "message": "Opening notepad vs code chrome. I did not understand that command."
+    },
+    {
+      "timestamp": "2026-05-09T07:59:28.258028+00:00",
+      "command": "close cursor and Chrome",
+      "intent": "structured.compound",
+      "status": "ok",
+      "message": "Closed 1 cursor window(s). I did not understand that command."
+    },
+    {
+      "timestamp": "2026-05-09T08:01:00.971200+00:00",
+      "command": "Roshan Vandana",
+      "intent": "structured.unknown",
+      "status": "ok",
+      "message": "Could not understand command"
+    },
+    {
+      "timestamp": "2026-05-09T08:01:08.606303+00:00",
+      "command": "play Russian Bandana",
+      "intent": "media.play_song",
+      "status": "ok",
+      "message": "Playing russian bandana on YouTube."
+    },
+    {
+      "timestamp": "2026-05-09T08:01:17.820122+00:00",
+      "command": "pause music",
+      "intent": "media.pause",
+      "status": "ok",
+      "message": "Paused music."
+    },
+    {
+      "timestamp": "2026-05-09T08:01:22.477013+00:00",
+      "command": "play next music",
+      "intent": "media.next_track",
+      "status": "ok",
+      "message": "Next track."
+    },
+    {
+      "timestamp": "2026-05-09T08:01:39.688478+00:00",
+      "command": "play next track",
+      "intent": "media.next_track",
+      "status": "ok",
+      "message": "Next track."
+    },
+    {
+      "timestamp": "2026-05-09T08:01:47.921670+00:00",
+      "command": "next",
+      "intent": "media.next_track",
+      "status": "ok",
+      "message": "Next track."
+    },
+    {
+      "timestamp": "2026-05-09T08:02:02.435585+00:00",
+      "command": "close Chrome",
+      "intent": "structured.command",
+      "status": "ok",
+      "message": "Closed 1 chrome window(s)."
+    },
+    {
+      "timestamp": "2026-05-09T08:02:06.520145+00:00",
+      "command": "open Chrome",
+      "intent": "structured.command",
+      "status": "ok",
+      "message": "Opening chrome."
+    },
+    {
+      "timestamp": "2026-05-09T08:02:15.934534+00:00",
+      "command": "pause music",
+      "intent": "media.pause",
+      "status": "ok",
+      "message": "Nothing is currently playing."
+    },
+    {
+      "timestamp": "2026-05-09T08:03:38.525677+00:00",
+      "command": "I think there are many flowers to the assistant memory",
+      "intent": "structured.unknown",
+      "status": "ok",
+      "message": "Could not understand command"
+    },
+    {
+      "timestamp": "2026-05-09T08:03:42.292118+00:00",
+      "command": "any idea",
+      "intent": "structured.unknown",
+      "status": "ok",
+      "message": "Could not understand command"
+    },
+    {
+      "timestamp": "2026-05-09T08:05:20.269236+00:00",
+      "command": "Memories imitated song play",
+      "intent": "structured.unknown",
+      "status": "ok",
+      "message": "Could not understand command"
+    },
+    {
+      "timestamp": "2026-05-09T08:05:24.784947+00:00",
+      "command": "investing",
+      "intent": "structured.unknown",
+      "status": "ok",
+      "message": "Could not understand command"
+    },
+    {
+      "timestamp": "2026-05-09T08:05:39.802745+00:00",
+      "command": "Who is the last command without internet lifecycle cooling process",
+      "intent": "structured.unknown",
+      "status": "ok",
+      "message": "Could not understand command"
+    },
+    {
+      "timestamp": "2026-05-09T08:05:43.277778+00:00",
+      "command": "Hindi video",
+      "intent": "structured.unknown",
+      "status": "ok",
+      "message": "Could not understand command"
+    },
+    {
+      "timestamp": "2026-05-09T08:06:24.490472+00:00",
+      "command": "nice",
+      "intent": "structured.unknown",
+      "status": "ok",
+      "message": "Could not understand command"
+    },
+    {
+      "timestamp": "2026-05-09T08:07:14.122434+00:00",
+      "command": "pause",
+      "intent": "media.pause",
+      "status": "ok",
+      "message": "Nothing is currently playing."
+    },
+    {
+      "timestamp": "2026-05-09T08:11:16.072638+00:00",
+      "command": "the movie comedy scene from authority",
+      "intent": "structured.unknown",
+      "status": "ok",
+      "message": "Could not understand command"
+    },
+    {
+      "timestamp": "2026-05-09T08:11:34.069210+00:00",
+      "command": "what is domestic violence",
+      "intent": "structured.unknown",
+      "status": "ok",
+      "message": "Could not understand command"
+    }
+  ],
+  "command_history": [
+    {
+      "timestamp": "2026-05-09T07:58:52.012152+00:00",
+      "command": "open vs code",
+      "intent": "structured.command",
+      "status": "ok",
+      "message": "Opening vs code."
+    },
+    {
+      "timestamp": "2026-05-09T07:58:57.350375+00:00",
+      "command": "close vs code",
+      "intent": "structured.command",
+      "status": "ok",
+      "message": "Closed 2 vs code window(s)."
+    },
+    {
+      "timestamp": "2026-05-09T07:59:08.485067+00:00",
+      "command": "open Notepad vs code Chrome and Microsoft edge",
+      "intent": "structured.compound",
+      "status": "ok",
+      "message": "Opening notepad vs code chrome. I did not understand that command."
+    },
+    {
+      "timestamp": "2026-05-09T07:59:28.258028+00:00",
+      "command": "close cursor and Chrome",
+      "intent": "structured.compound",
+      "status": "ok",
+      "message": "Closed 1 cursor window(s). I did not understand that command."
+    },
+    {
+      "timestamp": "2026-05-09T08:01:00.971200+00:00",
+      "command": "Roshan Vandana",
+      "intent": "structured.unknown",
+      "status": "ok",
+      "message": "Could not understand command"
+    },
+    {
+      "timestamp": "2026-05-09T08:01:08.606303+00:00",
+      "command": "play Russian Bandana",
+      "intent": "media.play_song",
+      "status": "ok",
+      "message": "Playing russian bandana on YouTube."
+    },
+    {
+      "timestamp": "2026-05-09T08:01:17.820122+00:00",
+      "command": "pause music",
+      "intent": "media.pause",
+      "status": "ok",
+      "message": "Paused music."
+    },
+    {
+      "timestamp": "2026-05-09T08:01:22.477013+00:00",
+      "command": "play next music",
+      "intent": "media.next_track",
+      "status": "ok",
+      "message": "Next track."
+    },
+    {
+      "timestamp": "2026-05-09T08:01:39.688478+00:00",
+      "command": "play next track",
+      "intent": "media.next_track",
+      "status": "ok",
+      "message": "Next track."
+    },
+    {
+      "timestamp": "2026-05-09T08:01:47.921670+00:00",
+      "command": "next",
+      "intent": "media.next_track",
+      "status": "ok",
+      "message": "Next track."
+    },
+    {
+      "timestamp": "2026-05-09T08:02:02.435585+00:00",
+      "command": "close Chrome",
+      "intent": "structured.command",
+      "status": "ok",
+      "message": "Closed 1 chrome window(s)."
+    },
+    {
+      "timestamp": "2026-05-09T08:02:06.520145+00:00",
+      "command": "open Chrome",
+      "intent": "structured.command",
+      "status": "ok",
+      "message": "Opening chrome."
+    },
+    {
+      "timestamp": "2026-05-09T08:02:15.934534+00:00",
+      "command": "pause music",
+      "intent": "media.pause",
+      "status": "ok",
+      "message": "Nothing is currently playing."
+    },
+    {
+      "timestamp": "2026-05-09T08:03:38.525677+00:00",
+      "command": "I think there are many flowers to the assistant memory",
+      "intent": "structured.unknown",
+      "status": "ok",
+      "message": "Could not understand command"
+    },
+    {
+      "timestamp": "2026-05-09T08:03:42.292118+00:00",
+      "command": "any idea",
+      "intent": "structured.unknown",
+      "status": "ok",
+      "message": "Could not understand command"
+    },
+    {
+      "timestamp": "2026-05-09T08:05:20.269236+00:00",
+      "command": "Memories imitated song play",
+      "intent": "structured.unknown",
+      "status": "ok",
+      "message": "Could not understand command"
+    },
+    {
+      "timestamp": "2026-05-09T08:05:24.784947+00:00",
+      "command": "investing",
+      "intent": "structured.unknown",
+      "status": "ok",
+      "message": "Could not understand command"
+    },
+    {
+      "timestamp": "2026-05-09T08:05:39.802745+00:00",
+      "command": "Who is the last command without internet lifecycle cooling process",
+      "intent": "structured.unknown",
+      "status": "ok",
+      "message": "Could not understand command"
+    },
+    {
+      "timestamp": "2026-05-09T08:05:43.277778+00:00",
+      "command": "Hindi video",
+      "intent": "structured.unknown",
+      "status": "ok",
+      "message": "Could not understand command"
+    },
+    {
+      "timestamp": "2026-05-09T08:06:24.490472+00:00",
+      "command": "nice",
+      "intent": "structured.unknown",
+      "status": "ok",
+      "message": "Could not understand command"
+    },
+    {
+      "timestamp": "2026-05-09T08:07:14.122434+00:00",
+      "command": "pause",
+      "intent": "media.pause",
+      "status": "ok",
+      "message": "Nothing is currently playing."
+    },
+    {
+      "timestamp": "2026-05-09T08:11:16.072638+00:00",
+      "command": "the movie comedy scene from authority",
+      "intent": "structured.unknown",
+      "status": "ok",
+      "message": "Could not understand command"
+    },
+    {
+      "timestamp": "2026-05-09T08:11:34.069210+00:00",
+      "command": "what is domestic violence",
+      "intent": "structured.unknown",
+      "status": "ok",
+      "message": "Could not understand command"
+    }
+  ]
+}
