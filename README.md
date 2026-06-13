@@ -244,13 +244,6 @@ P2, bookmark this page
 P2, scroll down
 ```
 
-### Productivity
-
-```text
-P2, paste email
-P2, save page as PDF
-```
-
 ### Applications
 
 ```text
@@ -263,7 +256,6 @@ P2, close Notepad window
 
 ```text
 P2, minimize window
-P2, snap window left
 ```
 
 ### Screenshots
@@ -291,7 +283,6 @@ You can configure:
 * Application shortcuts
 * Text snippets
 * Screenshot locations
-* PDF export locations
 * Browser commands
 * Voice recognition settings
 
